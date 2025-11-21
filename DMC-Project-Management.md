@@ -16,7 +16,7 @@
 </td>
 <td>
 
-https://jihulab.com/VanFSP/dmc2/-/issues/1
+https://github.com/vangit147/DMC/issues/1
 </td>
 <td>
 
